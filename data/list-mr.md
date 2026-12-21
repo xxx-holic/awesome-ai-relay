@@ -42,6 +42,7 @@
 | mayi-eur.llmport.io | [mayi-eur.llmport.io](https://mayi-eur.llmport.io/) |
 | maylily.xyz | [maylily.xyz](https://maylily.xyz/) |
 | MaynorAPI | [tryallapi.com](https://tryallapi.com/) |
+| 码愿 WishToApp | [sub2api.wishtoapp.com](https://sub2api.wishtoapp.com/) |
 | m-c-api.com | [m-c-api.com](https://m-c-api.com/) |
 | mdlbus.com | [mdlbus.com](https://mdlbus.com/) |
 | meapi.space | [meapi.space](https://meapi.space/) |
